@@ -29,3 +29,10 @@ Nov 27, 2026
 	- agent memory / compaction as a causal variable of offloading → e.g. RL agents to save memory so the human isn't cut out.
 	- multi-agent version: how does human agency change when working with a swarm of agents (losing track of subagents)?
 	- general-purpose methods + benchmarks first, domain-specific later. Irina is interested in this.
+
+
+---
+
+Dec 2, 2026
+
+- Multimodal agents memory
