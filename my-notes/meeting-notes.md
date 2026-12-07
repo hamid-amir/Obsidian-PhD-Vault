@@ -44,3 +44,4 @@ Dec 9, 2026
 Pre meeting notes:
 - I'm a little skeptical about the Multimodal agents memory direction.
 - It is a very crowded area. We need a specific angle.
+- No sense of multi agency. Most works are focused on a single model/agent.
