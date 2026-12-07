@@ -44,7 +44,11 @@ Dec 9, 2026
 Pre meeting notes:
 - I'm a little skeptical about the Multimodal agents memory direction.
 - It is a very crowded area. We need a specific angle.
+	- Implicit invalidation is not being captured by the existing benchmarks. i.e when and image quietly invalidate a previous stored memory. However, I don't think its a very practical and abundant issue (?)
 - No taste of multi agents. Most works are focused on a single model/agent.
 - At some point it needs vision background. Also not very theory supported field.
 
 - What about each one of us go and examine a separate direction to some good extend and come up with a short (the problem, what's done, what we can done). The idea is to diversify our possible direction as much as possible, and also narrow down them further.
+
+
+Post meeting notes:
