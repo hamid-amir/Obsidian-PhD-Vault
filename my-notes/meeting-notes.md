@@ -42,4 +42,5 @@ Dec 2, 2026
 Dec 9, 2026
 
 Pre meeting notes:
-- Multimodal agents memory is a very crowded area. We need a specific angle. 
+- I'm a little skeptical about the Multimodal agents memory direction.
+- It is a very crowded area. We need a specific angle.
