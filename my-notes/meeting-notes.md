@@ -36,3 +36,10 @@ Nov 27, 2026
 Dec 2, 2026
 
 - Multimodal agents memory
+
+----
+
+Dec 9, 2026
+
+Pre meeting notes:
+- Multimodal agents memory is a very crowded area. We need a specific angle. 
