@@ -60,5 +60,5 @@ Post meeting notes:
 Dec 14, 2026
 
 - How does SIGs work? Can we join any of them and discuss about the related topics?
-- Feel separated, want to know more about UKP staff. Possible to have a short visit to Darmsdat early next year? Preferably before Anmol leave!
+- Feel separated, want to know more about UKP staff. Possible to have a short visit to Darmsdat early next year?
 - When should we do the registering in TUDa?
