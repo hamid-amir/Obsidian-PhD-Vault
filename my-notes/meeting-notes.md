@@ -52,3 +52,5 @@ Pre meeting notes:
 
 
 Post meeting notes:
+
+- clearing the Motivation
