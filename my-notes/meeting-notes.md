@@ -63,4 +63,5 @@ Dec 14, 2026
 - Feel separated, want to know more about UKP staff. Possible to have a short visit to Darmsdat early next year?
 - When should we do the registering in TUDa?
 
-- spent more time on the directions rather than finding the exact gap and approach 
+- spent more time on the directions rather than finding the exact gap and approach
+- two parallel projects instead of one. each leading by me or sina, supervised by anmol -> increase our chance, explore more,
